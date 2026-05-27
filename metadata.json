@@ -1,0 +1,6 @@
+{
+  "name": "SRI RAM BOOK STORE AND GIFT HOUSE",
+  "description": "Modern bookstore and gift shop website in Puri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
